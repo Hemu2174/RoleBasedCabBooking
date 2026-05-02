@@ -1,0 +1,98 @@
+# ==========================================
+# FRONTEND (Node.js / React + Vite)
+# ==========================================
+frontend/node_modules/
+frontend/dist/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnp
+frontend/.pnp.js
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/.vscode/
+frontend/.idea/
+frontend/*.swp
+frontend/*.swo
+frontend/.DS_Store
+
+# ==========================================
+# BACKEND (Java / Spring Boot / Maven)
+# ==========================================
+backend/target/
+backend/bin/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.factorypath
+backend/*.class
+backend/*.jar
+backend/*.war
+backend/*.nar
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/.mvn/wrapper/maven-wrapper.properties
+backend/pom.xml.tag
+backend/pom.xml.releaseBackup
+backend/pom.xml.versionsBackup
+backend/pom.xml.next
+backend/release.properties
+backend/dependency-reduced-pom.xml
+backend/.gradle/
+backend/build/
+backend/.idea/
+backend/out/
+backend/*.iml
+backend/*.iws
+backend/*.ipr
+backend/.vscode/
+backend/*.log
+
+# ==========================================
+# IDE & Editor Files
+# ==========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# ==========================================
+# OS Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# Local Environment Files
+# ==========================================
+.env
+.env.local
+.env.*.local
+.env.production
+local.properties
+
+# ==========================================
+# Misc
+# ==========================================
+*.orig
+*.bak
+*.tmp
+*.temp
+*.swp
